@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://TU-URL-AQUI/sitemap.xml
+Sitemap: https://lab16-portafolio-hiro.vercel.app/sitemap.xml   

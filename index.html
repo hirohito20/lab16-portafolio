@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    
+    <title>Mi Portafolio Web | Desarrollo Front-End</title>
+    <meta name="description" content="Portafolio personal de desarrollo web front-end. Proyectos en HTML, CSS y JavaScript.">
+    <meta name="keywords" content="desarrollador web, front-end, HTML, CSS, JavaScript, portafolio">
+    <meta name="author" content="Tu Nombre">
+
+    
+    <meta property="og:title" content="Mi Portafolio Web">
+    <meta property="og:description" content="Proyectos de desarrollo web front-end con HTML, CSS y JavaScript.">
+    <meta property="og:image" content="images/hero.jpg">
+    <meta property="og:url" content="https://mi-portafolio.vercel.app">
+    <meta property="og:type" content="website">
+
+    <link rel="stylesheet" href="styles.css">
+
+    <script src="app.js"></script>
+</head>
+<body>
+
+   
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#inicio" class="nav-logo">&lt;DevPortafolio /&gt;</a>
+            <ul class="nav-links">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+
+    <section id="inicio" class="hero">
+        <img src="images/hero.jpg" alt="Banner principal del portafolio" class="hero-bg">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-greeting">👋 Hola, soy</p>
+            <h1 class="hero-name">Hirohito Alexandre Tarazona Quispe</h1>
+            <p class="hero-role">Desarrollador Web Front-End</p>
+            <a href="#proyectos" class="btn-primary">Ver mis proyectos</a>
+        </div>
+    </section>
+
+    <section id="proyectos" class="projects-section">
+        <div class="container">
+            <h2 class="section-title">Mis Proyectos</h2>
+            <p class="section-subtitle">Algunos trabajos recientes en desarrollo web</p>
+
+            <div class="projects-grid">
+
+                <div class="project-card">
+                    <img src="images/proyecto1.jpg" alt="Proyecto 1 - Tienda Online">
+                    <div class="card-content">
+                        <span class="badge">HTML / CSS</span>
+                        <h3>Tienda Online</h3>
+                        <p>Diseño de una tienda de productos con catálogo, carrito y checkout responsivo.</p>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="images/proyecto2.jpg" alt="Proyecto 2 - Dashboard Admin">
+                    <div class="card-content">
+                        <span class="badge">JavaScript</span>
+                        <h3>Dashboard Admin</h3>
+                        <p>Panel de administración con gráficas, tablas de datos y gestión de usuarios.</p>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="images/proyecto3.jpg" alt="Proyecto 3 - Blog Personal">
+                    <div class="card-content">
+                        <span class="badge">CSS Grid</span>
+                        <h3>Blog Personal</h3>
+                        <p>Blog con sistema de categorías, búsqueda en tiempo real y modo oscuro.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre-mi" class="about-section">
+        <div class="container about-grid">
+
+            <div class="about-image">
+                <img src="images/perfil.jpg" alt="Foto de perfil">
+            </div>
+
+            <div class="about-text">
+                <h2 class="section-title">Sobre mí</h2>
+                <p>Soy estudiante de Diseño de Interfaces de Programación Avanzado. Me apasiona crear experiencias web rápidas, accesibles y visualmente atractivas.</p>
+                <p>Actualmente aprendiendo sobre optimización web, Core Web Vitals y buenas prácticas de despliegue continuo.</p>
+                <div class="skills-tags">
+                    <span class="tag">HTML5</span>
+                    <span class="tag">CSS3</span>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">Git</span>
+                    <span class="tag">Vercel</span>
+                    <span class="tag">SEO</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contacto" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Contacto</h2>
+            <p class="section-subtitle">¿Tienes algún proyecto en mente? ¡Hablemos!</p>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span class="contact-icon">📧</span>
+                    <span>hirohitotarazona@gmail.com</span>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">🐙</span>
+                    <span>github.com/hirohito20</span>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">🌐</span>
+                    <span>mi-portafolio.vercel.app</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; <span id="year"></span> Mi Portafolio Web · Hecho con HTML, CSS y JavaScript</p>
+        </div>
+    </footer>
+
+</body>
+</html>

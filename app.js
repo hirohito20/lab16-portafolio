@@ -1,20 +1,4 @@
-// =============================================
-// app.js — Script principal del portafolio
-//
-// ⚠️  LAB 16 — PASO 3:
-// Este script se carga en el <head> SIN el
-// atributo "defer". El navegador detiene el
-// renderizado de la página mientras lo descarga
-// y lo ejecuta (bloqueo de render).
-//
-// Solución en el Lab 16:
-//   Cambiar en index.html:
-//   <script src="app.js">
-//   por:
-//   <script src="app.js" defer>
-// =============================================
 
-// Espera a que el DOM esté completamente cargado
 document.addEventListener('DOMContentLoaded', function () {
 
     // Muestra el año actual en el footer
@@ -34,7 +18,21 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     });
 
-    console.log('Lab 16 — Portafolio base cargado. ¡Hora de optimizar!');
+    // Google Analytics 4: eventos personalizados
+    function track(name, params) {
+        if (typeof gtag === 'function') { gtag('event', name, params || {}); }
+    }
+    var btn = document.querySelector('.btn-primary');
+    if (btn) {
+        btn.addEventListener('click', function () { track('click_ver_proyectos'); });
+    }
+    document.querySelectorAll('.nav-links a').forEach(function (link) {
+        link.addEventListener('click', function () {
+            track('click_menu', { seccion: this.getAttribute('href') });
+        });
+    });
+
+    console.log('Lab 16 — Portafolio optimizado cargado.');
 });
 
 // Efecto visual: el nav cambia de apariencia al hacer scroll

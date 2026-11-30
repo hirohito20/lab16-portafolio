@@ -1,0 +1,12 @@
+ANTES DE SUBIR A GITHUB (Ctrl+Shift+H en VS Code = buscar y reemplazar en todos los archivos)
+
+1) TU-URL-AQUI            -> tu URL de Vercel SIN https://   (ej: lab16-portafolio.vercel.app)
+2) G-XXXXXXXXXX           -> tu ID de medición de GA4 (index.html, 2 lugares)
+3) TU-EMAIL-AQUI          -> tu correo real
+4) TU-USUARIO-GITHUB      -> tu usuario de GitHub
+
+Orden recomendado (para tener el puntaje "antes" real):
+ a) Sube y despliega primero la version ORIGINAL (lab16-starter.zip) y corre Lighthouse -> anota Performance, LCP, CLS.
+ b) Luego reemplaza el proyecto por esta version optimizada, haz los 4 reemplazos, git add . / commit / push.
+ c) Corre Lighthouse otra vez -> anota los valores finales.
+Las imagenes proyecto1-3 y perfil ya estan en .webp (mismas medidas). Si usas fotos propias, convierte las tuyas en squoosh.app y reemplaza los .webp.

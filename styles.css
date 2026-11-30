@@ -4,13 +4,13 @@
 
 /* ---- Variables globales ---- */
 :root {
-    --color-primary:      #2563eb;
-    --color-primary-dark: #1d4ed8;
-    --color-accent:       #06b6d4;
-    --color-dark:         #0f172a;
-    --color-dark-2:       #1e293b;
-    --color-light:        #f8fafc;
-    --color-gray:         #64748b;
+    --color-primary:      #7c3aed;
+    --color-primary-dark: #6d28d9;
+    --color-accent:       #f59e0b;
+    --color-dark:         #1a1033;
+    --color-dark-2:       #2a1a4d;
+    --color-light:        #faf7ff;
+    --color-gray:         #6b6280;
     --color-white:        #ffffff;
     --radius:             12px;
     --shadow:             0 4px 20px rgba(0, 0, 0, 0.1);
@@ -44,7 +44,7 @@ nav {
     left: 0;
     right: 0;
     z-index: 1000;
-    background: rgba(15, 23, 42, 0.95);
+    background: rgba(26, 16, 51, 0.95);
     backdrop-filter: blur(10px);
     padding: 1rem 2rem;
     transition: box-shadow var(--transition);
@@ -114,8 +114,8 @@ nav.scrolled {
     inset: 0;
     background: linear-gradient(
         135deg,
-        rgba(15, 23, 42, 0.88) 0%,
-        rgba(37, 99, 235, 0.65) 100%
+        rgba(26, 16, 51, 0.88) 0%,
+        rgba(124, 58, 237, 0.65) 100%
     );
     z-index: 1;
 }
